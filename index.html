@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ร้านของฝากทะเลใต้ - คัดสรรของฝากจากแดนใต้ ส่งต่อความสุขถึงคุณ</title>
+  <!-- Google Fonts: Prompt สำหรับหัวข้อและข้อความภาษาไทยที่ทันสมัย -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. แถบนำทางด้านบน (Sticky Navigation Bar) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <img src="images/logo.png" alt="โลโก้ร้านของฝากทะเลใต้" class="brand-logo">
+        <span class="brand-name">ร้านของฝากทะเลใต้</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนูนำทาง">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-item">หน้าแรก</a>
+        <a href="#highlights" class="nav-item">จุดเด่นของเรา</a>
+        <a href="#products" class="nav-item">สินค้าแนะนำ</a>
+        <a href="#promotion" class="nav-item">โปรโมชั่น</a>
+        <a href="#contact" class="nav-item">ติดต่อเรา</a>
+        <button class="cart-btn" id="cartBtn" aria-label="ตะกร้าสินค้า">
+          <img src="images/icon-02.png" alt="ตะกร้าสินค้า" class="nav-cart-icon">
+          <span>ตะกร้า</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. ส่วนเปิดหน้าเว็บ (Hero Section) -->
+  <section id="home" class="hero-section">
+    <div class="hero-wrapper">
+      <img src="images/banner.jpg" alt="ของฝากจากแดนใต้ ส่งต่อความสุขถึงคุณ" class="hero-banner-img">
+      <!-- พื้นที่คลิกเชื่อมต่อไปยังส่วนสินค้า สอดคล้องกับปุ่มในแบนเนอร์ -->
+      <a href="#products" class="hero-cta-overlay" aria-label="เลือกชมสินค้าของเรา">
+        <span class="sr-only">เลือกชมสินค้าของเรา</span>
+      </a>
+    </div>
+    <!-- ปุ่มสำรองสำหรับหน้าจอมือถือเพื่อให้กดง่ายขึ้น -->
+    <div class="hero-mobile-action">
+      <a href="#products" class="btn btn-primary">เลือกชมสินค้าของเรา</a>
+    </div>
+  </section>
+
+  <!-- 3. ส่วนจุดเด่นของร้าน (Value Proposition / Highlights - ครบทั้ง 5 ไอคอน) -->
+  <section id="highlights" class="highlights-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">ทำไมต้องของฝากจากร้านเรา?</h2>
+        <p class="section-subtitle">ส่งตรงความอร่อยและเอกลักษณ์ท้องถิ่นภาคใต้แท้ๆ ถึงมือคุณ</p>
+      </div>
+
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-icon-wrap">
+            <img src="images/icon-01.png" alt="สูตรต้นตำรับพื้นบ้านภาคใต้">
+          </div>
+          <h3>สูตรต้นตำรับพื้นบ้าน</h3>
+          <p>ปรุงอย่างพิถีพิถันตามสูตรดั้งเดิมของชาวปักษ์ใต้ รสชาติเข้มข้นถึงเครื่อง</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon-wrap">
+            <img src="images/icon-02.png" alt="เลือกช้อปสะดวก เหมาะเป็นของฝาก">
+          </div>
+          <h3>เหมาะสำหรับเป็นของฝาก</h3>
+          <p>บรรจุภัณฑ์สะอาด ทันสมัย พกพาสะดวก พร้อมมอบให้คนพิเศษในทุกโอกาส</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon-wrap">
+            <img src="images/icon-03.png" alt="ราคาคุ้มค่า โปรโมชั่นจัดเต็ม">
+          </div>
+          <h3>ราคาคุ้มค่า สบายกระเป๋า</h3>
+          <p>สินค้าคุณภาพเกรดพรีเมียมในราคาย่อมเยา พร้อมโปรโมชั่นสุดคุ้มตลอดปี</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon-wrap">
+            <img src="images/icon-04.png" alt="คัดสรรคุณภาพ สดใหม่ ปลอดภัย">
+          </div>
+          <h3>คัดสรรคุณภาพ สดใหม่</h3>
+          <p>ใส่ใจทุกขั้นตอนการผลิต ใช้วัตถุดิบสดใหม่ สะอาด ปลอดภัย มั่นใจได้ทุกชิ้น</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon-wrap">
+            <img src="images/icon-05.png" alt="ส่งตรงจากแหล่งผลิตภาคใต้">
+          </div>
+          <h3>ส่งตรงจากแหล่งผลิตแดนใต้</h3>
+          <p>รวบรวมของดีขึ้นชื่อจากชุมชนประมงและเกษตรกรภาคใต้ ส่งตรงถึงหน้าบ้านคุณ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ส่วนรายการสินค้าแนะนำ (Product Showcase Grid - 3 คอลัมน์) -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">สินค้าขายดีประจำร้าน</h2>
+        <p class="section-subtitle">ของฝากขึ้นชื่อที่ใครได้ลองก็ต้องติดใจ</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- การ์ดสินค้าที่ 1 -->
+        <article class="product-card">
+          <div class="product-img-box">
+            <img src="images/product-01.jpg" alt="น้ำพริกกุ้งเสียบ ร้านของฝากทะเลใต้">
+          </div>
+          <div class="product-meta">
+            <div class="product-info-row">
+              <span class="product-weight">ขนาด 180 กรัม (กระปุก)</span>
+              <span class="product-price">฿129</span>
+            </div>
+            <button class="btn btn-primary btn-full add-to-cart" data-name="น้ำพริกกุ้งเสียบ" data-price="129">
+              <img src="images/icon-02.png" alt="" class="btn-icon">
+              <span>เพิ่มลงตะกร้า</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- การ์ดสินค้าที่ 2 -->
+        <article class="product-card">
+          <div class="product-img-box">
+            <img src="images/product-02.jpg" alt="มะม่วงอบแห้ง ร้านของฝากทะเลใต้">
+          </div>
+          <div class="product-meta">
+            <div class="product-info-row">
+              <span class="product-weight">ขนาด 200 กรัม (ถุงซิปล็อก)</span>
+              <span class="product-price">฿95</span>
+            </div>
+            <button class="btn btn-primary btn-full add-to-cart" data-name="มะม่วงอบแห้ง" data-price="95">
+              <img src="images/icon-02.png" alt="" class="btn-icon">
+              <span>เพิ่มลงตะกร้า</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- การ์ดสินค้าที่ 3 -->
+        <article class="product-card">
+          <div class="product-img-box">
+            <img src="images/product-03.jpg" alt="ข้าวเกรียบปลา ร้านของฝากทะเลใต้">
+          </div>
+          <div class="product-meta">
+            <div class="product-info-row">
+              <span class="product-weight">ขนาด 150 กรัม (ถุงซิปล็อก)</span>
+              <span class="product-price">฿85</span>
+            </div>
+            <button class="btn btn-primary btn-full add-to-cart" data-name="ข้าวเกรียบปลา" data-price="85">
+              <img src="images/icon-02.png" alt="" class="btn-icon">
+              <span>เพิ่มลงตะกร้า</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ส่วนโปรโมชั่นพิเศษ (Promotion Banner Section) -->
+  <section id="promotion" class="promotion-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="promo-badge-title">
+          <img src="images/icon-03.png" alt="โปรโมชั่นพิเศษ" class="promo-title-icon">
+          <h2 class="section-title">โปรโมชั่นสุดคุ้มประจำเดือน</h2>
+        </div>
+        <p class="section-subtitle">ซื้อฝากคนที่คุณรัก คุ้มค่ายิ่งกว่าเมื่อสั่งซื้อเป็นชุด</p>
+      </div>
+
+      <div class="promo-showcase">
+        <div class="promo-image-container">
+          <img src="images/promotion.jpg" alt="โปรโมชั่นร้านของฝากทะเลใต้">
+        </div>
+        <div class="promo-action">
+          <button class="btn btn-primary btn-lg add-to-cart" data-name="ชุดเซ็ตโปรโมชั่นของฝากทะเลใต้" data-price="279">
+            <img src="images/icon-03.png" alt="" class="btn-icon">
+            <span>รับสิทธิ์โปรโมชั่น / สั่งซื้อชุดสุดคุ้ม</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ส่วนข้อมูลติดต่อและพิกัดร้าน (Footer & Contact Section) -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="images/logo.png" alt="โลโก้ร้านของฝากทะเลใต้" class="footer-logo">
+          <h3>ร้านของฝากทะเลใต้</h3>
+        </div>
+        <p>ศูนย์รวมของฝากและสินค้าพื้นเมืองคุณภาพดีจากภาคใต้ คัดสรรด้วยใจ เพื่อส่งต่อความอร่อยและความสุขถึงบ้านคุณ</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>เมนูลัด</h4>
+        <ul>
+          <li><a href="#home">หน้าแรก</a></li>
+          <li><a href="#highlights">จุดเด่นของเรา</a></li>
+          <li><a href="#products">สินค้าแนะนำ</a></li>
+          <li><a href="#promotion">โปรโมชั่นพิเศษ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>ติดต่อเราและเวลาทำการ</h4>
+        <p class="contact-item-with-icon">
+          <img src="images/icon-05.png" alt="พิกัดร้าน" class="footer-mini-icon">
+          <span><strong>ที่ตั้งร้าน:</strong> อำเภอเมือง จังหวัดสงขลา (ใกล้แหล่งท่องเที่ยวชายทะเล)</span>
+        </p>
+        <p><strong>โทรศัพท์:</strong> 089-123-4567</p>
+        <p><strong>Line Official:</strong> @talaytai-souvenir</p>
+        <p><strong>เปิดบริการ:</strong> ทุกวัน เวลา 08:30 – 19:30 น.</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 ร้านของฝากทะเลใต้ สงวนลิขสิทธิ์</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- หน้าต่างตะกร้าสินค้า (Cart Modal) -->
+  <div class="modal-backdrop" id="cartModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>ตะกร้าสินค้าของคุณ</h3>
+        <button class="modal-close" id="closeModal" aria-label="ปิดหน้าต่าง">&times;</button>
+      </div>
+      <div class="modal-body" id="cartItemsList">
+        <p class="empty-cart-msg">ยังไม่มีสินค้าในตะกร้า</p>
+      </div>
+      <div class="modal-footer">
+        <div class="cart-total-row">
+          <span>ยอดรวมทั้งหมด:</span>
+          <strong id="cartTotal">฿0</strong>
+        </div>
+        <button class="btn btn-primary btn-full" id="checkoutBtn">ยืนยันการสั่งซื้อ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- แจ้งเตือนเมื่อเพิ่มสินค้า (Toast Notification) -->
+  <div class="toast" id="toast">เพิ่มสินค้าลงตะกร้าเรียบร้อยแล้ว</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
